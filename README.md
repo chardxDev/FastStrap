@@ -1,5 +1,7 @@
 # FastStrap
 
+https://discord.gg/fZRNSYw2H
+
 FastStrap is an Android app that uses [Shizuku](https://shizuku.rikka.app/) to edit Roblox FFlags (client settings) for better performance.
 
 ## Features
