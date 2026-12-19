@@ -1,48 +1,71 @@
-# FastStrap
+🚀 FastStrap – Android
 
-https://discord.gg/fZRNSYw2H
+Take control of your Roblox experience!
 
-FastStrap is an Android app that uses [Shizuku](https://shizuku.rikka.app/) to edit Roblox FFlags (client settings) for better performance.
+FastStrap is an Android application designed to give Roblox players more control over their game configuration through FastFlags (FFlags), customization options, performance-related settings, and Shizuku integration.
 
-## Features
+Built with customization and flexibility in mind, FastStrap brings useful Roblox configuration tools together in one place.
 
-- Unlock the frame rate cap
-- FPS counter overlay
-- Flat gray sky, no grass, no shadows, and low texture quality toggles
-- 6 built-in color themes
-- View and remove applied flags at any time
+---
 
-## Requirements
+⚡ Performance & Optimization
 
-- Android 8.0 (API 26) or newer
-- [Shizuku](https://shizuku.rikka.app/) running with permission granted
-- Roblox installed (`com.roblox.client`)
+- 🎮 Customize Roblox FastFlags to adjust supported game settings.
+- 🚀 Create and manage performance-focused configurations.
+- 🛠️ Fine-tune available rendering and networking options.
+- 📦 Import and export custom configurations.
 
-## How it works
+🎛️ FastFlags Editor
 
-FastStrap writes `ClientAppSettings.json` to `/data/local/tmp`, sets
-`debug.graphics.game_default_frame_rate.disabled`, and restarts Roblox through
-Shizuku shell access. Nothing is modified permanently and all flags can be
-removed from the app.
+- ✏️ Edit individual Roblox FastFlags.
+- 🔍 Manage and organize flag configurations.
+- ➕ Add custom flags and modify existing values.
+- 📄 Work with Roblox-compatible JSON configurations.
+- 🔄 Easily switch between different configurations.
 
-## Build
+🎯 Presets & Customization
 
-1. Install the Android SDK (compileSdk 35)
-2. Run `./gradlew assembleDebug` or open the project in Android Studio
-3. The APK is generated at `app/build/outputs/apk/debug/app-debug.apk`
+- 🎮 Organize configurations into custom presets.
+- ⚙️ Configure settings for different gaming preferences.
+- 📥 Import existing presets.
+- 📤 Export and share configurations.
 
-## Usage
+🔗 Shizuku Integration
 
-1. Start Shizuku
-2. Open FastStrap and grant it Shizuku permission
-3. Toggle the tweaks you want and tap Apply
-4. Roblox restarts with the flags applied
+- 📱 Uses Shizuku-supported functionality for Android system-level operations.
+- 🔧 Provides an alternative to relying on traditional root access for supported operations.
+- 🛠️ Designed around Android compatibility and permission management.
 
-## Disclaimer
+📱 Device Compatibility
 
-This project is not affiliated with Roblox Corporation. Modifying client
-settings may violate the Roblox Terms of Use. Use at your own risk.
+- 🔍 Check device compatibility with supported features.
+- ⚙️ Account for differences between Android versions and devices.
+- 📋 Keep configuration and device information organized.
 
-## License
+🌟 Project Goals
 
-[MIT](LICENSE)
+FastStrap aims to provide:
+
+- A clean and accessible interface.
+- More control over Roblox configurations.
+- Flexible FastFlags management.
+- Convenient preset organization.
+- Continued improvements to Android compatibility.
+
+---
+
+💬 Community & Support
+
+Have questions, suggestions, or feedback? Join the FastStrap community!
+
+🔗 Discord Server: https://discord.gg/Ey5Wk8a49J
+
+---
+
+⚠️ Disclaimer
+
+FastStrap is an independent Android project and is not affiliated with, endorsed by, or officially supported by Roblox Corporation.
+
+FastFlags may change, become unsupported, or behave differently depending on the Roblox version and device. Not every configuration guarantees improved performance.
+
+Made for Android Roblox customization enthusiasts. ❤️
